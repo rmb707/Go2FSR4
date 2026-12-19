@@ -27,6 +27,6 @@ To restore your previous driver, use **Uninstall** in the same app.
 
 Supports **Legion Go 2 Z2 Extreme / Radeon 890M**, Windows 11, starting Lenovo driver **32.0.23033.5002**. Requires internet and **12 GB free**.
 
-[Install/recovery details](docs/SECURITY-AND-RECOVERY.md) · [MIT license](LICENSE)
+[Install/recovery details](docs/SECURITY-AND-RECOVERY.md) · [MITNC-1.0 license](LICENSE)
 
 <a href="https://ko-fi.com/Z8Z2LCWU8"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support Go2FSR4"></a>
